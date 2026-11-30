@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "Antía Silva | Directora y actriz de teatro",
+    "description": "Conoce a Antía Silva, directora y actriz de teatro, sus proyectos y próximas presentaciones."
+  },
+  "person": {
+    "name": "Antía Silva",
+    "job_titles": [
+      "Directora de teatro",
+      "Actriz"
+    ],
+    "email": {
+      "value": "contacto@example.com",
+      "is_mock": true
+    },
+    "same_as": []
+  },
+  "hero": {
+    "eyebrow": "Teatro · Creación · Interpretación",
+    "headline": "El teatro se hace en compañía.",
+    "intro": "Antía Silva es directora y actriz de teatro. Participa en sus propias obras y colabora con otros artistas en la creación y dirección de proyectos.",
+    "is_mock": false
+  },
+  "about": {
+    "biography": "Esta biografía es un texto de muestra pendiente de revisión y aprobación por Antía.",
+    "is_mock": true,
+    "portrait": {
+      "src": null,
+      "alt": "",
+      "placeholder": "Retrato autorizado pendiente",
+      "is_mock": true
+    }
+  },
+  "collaboration": {
+    "text": "Cada proceso es distinto. El trabajo puede incluir revisar el guion y buscar soluciones para las necesidades de vestuario o espacio de ensayo, según lo que se acuerde con cada equipo.",
+    "is_mock": true
+  },
+  "experience": {
+    "creations": [
+      {
+        "title": "Creación de muestra 01",
+        "role": "Creación y dirección (muestra)",
+        "year": "Año de muestra",
+        "is_mock": true
+      }
+    ],
+    "participations": [
+      {
+        "title": "Obra de muestra 01",
+        "role": "Interpretación (muestra)",
+        "year": "Año de muestra",
+        "is_mock": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "title": "La escena abierta · Evento de muestra",
+      "date": "2099-06-14",
+      "date_label": "14 junio 2099",
+      "venue": "Espacio teatral de muestra",
+      "role": "Dirección (muestra)",
+      "url": "",
+      "is_mock": true
+    },
+    {
+      "title": "Voces en ensayo · Evento de muestra",
+      "date": "2099-07-08",
+      "date_label": "8 julio 2099",
+      "venue": "Sala de muestra",
+      "role": "Interpretación (muestra)",
+      "url": "",
+      "is_mock": true
+    },
+    {
+      "title": "Un guion por descubrir · Evento de muestra",
+      "date": "2099-09-22",
+      "date_label": "22 septiembre 2099",
+      "venue": "Lugar por confirmar (muestra)",
+      "role": "Creación colectiva (muestra)",
+      "url": "",
+      "is_mock": true
+    }
+  ]
+}

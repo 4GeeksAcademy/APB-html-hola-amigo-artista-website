@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{DESCRIPTION}}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{TITLE}}">
+    <meta property="og:description" content="{{DESCRIPTION}}">
+    <title>{{TITLE}}</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="application/ld+json">{{JSON_LD}}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <a class="brand" href="#Hero" aria-label="Antía Silva, inicio">
+        <span class="brand__name">Antía Silva</span>
+        <span class="brand__role">Directora · Actriz</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="site-nav">
+          <li><a href="#About">Sobre mí</a></li>
+          <li><a href="#Experience">Trayectoria</a></li>
+          <li><a href="#Events">Próximas presentaciones</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-section" id="Hero" aria-labelledby="hero-title">
+        <div class="hero__topline">
+          <p>{{HERO_EYEBROW}}</p>
+          <p class="hero__issue">01 <span aria-hidden="true">/</span> 04</p>
+        </div>
+        <div class="hero__body">
+          <p class="sample-note">Presentación profesional</p>
+          <h1 id="hero-title">{{HERO_HEADLINE}}</h1>
+          <p class="hero__intro">{{HERO_INTRO}}</p>
+          <div class="hero__actions">
+            <a class="action-link action-link--bright" href="#Experience">Explorar trayectoria <span aria-hidden="true">&rarr;</span></a>
+            <a class="action-link action-link--quiet" href="#Events">Ver presentaciones</a>
+          </div>
+        </div>
+        <p class="hero__signature" aria-hidden="true">AS<span>.</span></p>
+        <div class="hero__bottomline">
+          <span>Teatro en proceso</span>
+          <a href="#About">Conocer a Antía <span aria-hidden="true">&darr;</span></a>
+        </div>
+      </section>
+
+      <section class="about page-section" id="About" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">01 / Sobre mí</p>
+          <h2 id="about-title">Una práctica hecha de preguntas.</h2>
+        </div>
+        <div class="about__content">
+          <figure class="portrait">
+            {{PORTRAIT}}
+          </figure>
+          <div class="about__copy">
+            {{BIO_NOTICE}}
+            <p class="about__biography">{{BIOGRAPHY}}</p>
+            <div class="collaboration">
+              <div class="collaboration__heading">
+                <h3>Crear en compañía</h3>
+                {{COLLABORATION_NOTICE}}
+              </div>
+              <p>{{COLLABORATION_TEXT}}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience page-section" id="Experience" aria-labelledby="experience-title">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="section-kicker">02 / Trayectoria</p>
+            <h2 id="experience-title">Obras, ideas y encuentros.</h2>
+          </div>
+          <p class="section-aside">Creaciones propias y proyectos compartidos.</p>
+        </div>
+        <div class="experience__columns">
+          <section class="experience-group" aria-labelledby="creations-title">
+            <h3 id="creations-title"><span>01</span> Creaciones y dirección</h3>
+            <ul class="work-list">{{CREATIONS}}</ul>
+          </section>
+          <section class="experience-group experience-group--alt" aria-labelledby="participations-title">
+            <h3 id="participations-title"><span>02</span> Obras en las que participa</h3>
+            <ul class="work-list">{{PARTICIPATIONS}}</ul>
+          </section>
+        </div>
+        <p class="data-disclaimer">Los elementos señalados como muestra son ficticios y están pendientes de confirmación.</p>
+      </section>
+
+      <section class="events page-section" id="Events" aria-labelledby="events-title">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="section-kicker">03 / En escena</p>
+            <h2 id="events-title">Próximas presentaciones.</h2>
+          </div>
+          <p class="section-aside">Fechas y lugares para volver a encontrarnos.</p>
+        </div>
+        <ul class="event-list">{{EVENTS}}</ul>
+        <p class="data-disclaimer">Los eventos de muestra son ficticios; consulta esta sección cuando se publiquen fechas confirmadas.</p>
+        <footer class="site-footer">
+          <div>
+            <p class="section-kicker">Contacto</p>
+            <h2>¿Hablamos de una obra?</h2>
+          </div>
+          <div class="site-footer__contact">
+            {{EMAIL_NOTICE}}
+            <a class="email-link" href="{{EMAIL_HREF}}">{{EMAIL_LABEL}}</a>
+            <ul class="social-links">{{SOCIAL_LINKS}}</ul>
+          </div>
+          <p class="site-footer__signature">Antía Silva <span>·</span> Teatro</p>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
